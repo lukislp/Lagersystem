@@ -1157,8 +1157,8 @@
       },
       "Scalar.AspNetCore": {
         "type": "Transitive",
-        "resolved": "3.4.1",
-        "contentHash": "D8pS1rZLircdlfpaA5YodQWrLTBpagk757Yhzsql1hGqXUUhMHEr7eWeRF/Ox9FjBE1BrsrdKTIT+43fmhFoUA=="
+        "resolved": "3.4.2",
+        "contentHash": "Mq8NwPi9qZzhuCtO5VMizYrBlJPKNexB/B8NPfbLnGs2dyDKjuUH0nPBV5P0SkfZTg9IEFpFnHhLRg9ZuOXVjw=="
       },
       "SciSharp.TensorFlow.Redist": {
         "type": "Transitive",
@@ -1675,7 +1675,7 @@
           "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore": "[10.0.15, )",
           "Microsoft.Extensions.Hosting.WindowsServices": "[10.0.15, )",
           "Microsoft.OpenApi": "[2.13.1, )",
-          "Scalar.AspNetCore": "[3.4.1, )",
+          "Scalar.AspNetCore": "[3.4.2, )",
           "Toolbelt.Blazor.I18nText": "[14.1.1, )"
         }
       },

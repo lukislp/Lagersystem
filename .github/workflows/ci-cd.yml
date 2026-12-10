@@ -267,8 +267,11 @@ jobs:
     # :latest/:$NEXT_VERSION tags. Runs after the release job (not before, see that job) -
     # a build/push failure here never leaves an orphaned, un-tagged GHCR image blocking
     # every future release via the duplicate-tag guard below.
+    # Gate on what the release job actually did, not on the dry-run decision of get-version:
+    # when main moves on mid-run the release job skips (the newer run releases), and building
+    # here anyway pushed :NEXT_VERSION early, so that newer run then hit the duplicate-tag guard.
     needs: [get-version, release]
-    if: github.event_name == 'push' && needs.get-version.outputs.released == 'true'
+    if: github.event_name == 'push' && needs.release.outputs.released == 'true'
     strategy:
       fail-fast: true
       matrix:
@@ -331,8 +334,8 @@ jobs:
           retention-days: 1
 
   docker-manifest-merge:
-    needs: [get-version, docker-build-push]
-    if: github.event_name == 'push' && needs.get-version.outputs.released == 'true'
+    needs: [get-version, release, docker-build-push]
+    if: github.event_name == 'push' && needs.release.outputs.released == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -383,8 +386,8 @@ jobs:
           echo "signed and verified ${{ env.IMAGE }}@${DIGEST}" | tee -a "$GITHUB_STEP_SUMMARY"
 
   trivy-scan:
-    needs: [get-version, docker-manifest-merge]
-    if: github.event_name == 'push' && needs.get-version.outputs.released == 'true'
+    needs: [get-version, release, docker-manifest-merge]
+    if: github.event_name == 'push' && needs.release.outputs.released == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:

@@ -19,7 +19,10 @@
     </PackageReference>
     <PackageReference Include="FluentAssertions" Version="8.11.0" />
     <PackageReference Include="NSubstitute" Version="6.2.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.16" />
+    <!-- Microsoft.AspNetCore.Components.Forms 10.0.0 arrives as a package here and would pull the
+         vulnerable Microsoft.Extensions.Validation 10.0.0 (CVE-2026-136568, fixed in 10.0.16). -->
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
     <PackageReference Include="coverlet.collector" Version="10.1.1">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>

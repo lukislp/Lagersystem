@@ -55,9 +55,9 @@
       },
       "Scalar.AspNetCore": {
         "type": "Direct",
-        "requested": "[3.5.1, )",
-        "resolved": "3.5.1",
-        "contentHash": "XYrit+F3MaTv5krPI1jeUAJyn9gMLNux53tmcbJn+vEfFjA+Bhs6y1yGLGtrp6O898DOGfNtMv5d1GM32RbvQQ=="
+        "requested": "[3.5.2, )",
+        "resolved": "3.5.2",
+        "contentHash": "EPK5a4I4qgITd/G1SOYFIXywVzad7ghnniWKzGwfDNWKHLD8uURYnFW2drl+3Fbi182OTSGAHtaMhQPqpdu27g=="
       },
       "Toolbelt.Blazor.I18nText": {
         "type": "Direct",

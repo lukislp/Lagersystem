@@ -35,7 +35,7 @@ RUN dotnet publish "LagersystemLVHome/LagersystemLVHome.csproj" \
     /p:StaticWebAssetsCopyToOutput=true
 
 # ---------- Runtime ----------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:70aed2775011f119f2f2cca25a498b252db7bd67e6a683fd2b76ac729c21e784 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:58897b6b156e7c62003bc29d3c7f6d1f203e29d018fa30dbe7f2bc9d4bf3e065 AS runtime
 WORKDIR /app
 
 # Native dependencies for SkiaSharp (libfontconfig + freetype + ICU).

@@ -75,8 +75,8 @@
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.1.100",
-        "contentHash": "wxD2Nvym47/wPcUzMRljyO/N27sJmNU7zJnxRMdFbNLboP8yxbFscFS2J97gabsQNSSHT1Hp8TAT1dCZfF1Syw==",
+        "resolved": "4.1.100.1",
+        "contentHash": "Vk0P1tLZk7osNBXxKJlgAhw1veapfX+XN4wD8MqU4LS6E8Z0vOB5Q4Pa7I/hoCNUZGRCT2big09GbFOJCrK99w==",
         "dependencies": {
           "AWSSDK.Extensions.Numerics": "[4.1.100, 5.0.0)",
           "System.IO.Hashing": "11.0.0"
@@ -89,10 +89,10 @@
       },
       "AWSSDK.S3": {
         "type": "Transitive",
-        "resolved": "4.1.100",
-        "contentHash": "ZkZ/mOeBGMn4WYURSEjTQ2Hit4tKP6rWgNA0mqqt+CImdJbEfOTSLHlCboGtXPc6xDJPqNKwNL82TE8kVTo/VQ==",
+        "resolved": "4.1.100.1",
+        "contentHash": "1LxtJe58m3UTjSXJOyg52niS+rABJ5AlxqSisghZb9fdBsAdUbyYtrAUgz/nRbxj8dQTvhsbmMoBKOBzIvYR/w==",
         "dependencies": {
-          "AWSSDK.Core": "[4.1.100, 5.0.0)"
+          "AWSSDK.Core": "[4.1.100.1, 5.0.0)"
         }
       },
       "Azure.Core": {
@@ -1069,7 +1069,7 @@
       "lagersystemlvhome.application": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.S3": "[4.1.100, )",
+          "AWSSDK.S3": "[4.1.100.1, )",
           "Azure.Storage.Blobs": "[12.30.2, )",
           "BCrypt.Net-Next": "[4.2.0, )",
           "ClosedXML": "[0.105.1, )",

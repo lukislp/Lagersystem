@@ -4,9 +4,9 @@
     "net10.0": {
       "Blazor-ApexCharts": {
         "type": "Direct",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "oQzHx0yiqlnM1EgaXv64tuQm+Silxbddb3zujIByjBsK/a3Tanm+U9LFRG/bbG1mcuF2tSFuhFWYaY7mkTx4bg=="
+        "requested": "[8.1.0, )",
+        "resolved": "8.1.0",
+        "contentHash": "xgItv94WKOWlRNCgFg8/tIXY5qxxhl2AvJyfWFxyxvLeNQjjTZVMe3T2FmAbf5iERm8PsiML8PsZKmQT/15hYA=="
       },
       "Blazor.Extensions.Canvas": {
         "type": "Direct",

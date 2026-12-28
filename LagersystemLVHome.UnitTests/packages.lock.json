@@ -155,8 +155,8 @@
       },
       "Blazor-ApexCharts": {
         "type": "Transitive",
-        "resolved": "8.0.0",
-        "contentHash": "oQzHx0yiqlnM1EgaXv64tuQm+Silxbddb3zujIByjBsK/a3Tanm+U9LFRG/bbG1mcuF2tSFuhFWYaY7mkTx4bg==",
+        "resolved": "8.1.0",
+        "contentHash": "xgItv94WKOWlRNCgFg8/tIXY5qxxhl2AvJyfWFxyxvLeNQjjTZVMe3T2FmAbf5iERm8PsiML8PsZKmQT/15hYA==",
         "dependencies": {
           "Microsoft.AspNetCore.Components": "10.0.0",
           "Microsoft.AspNetCore.Components.Web": "10.0.0",
@@ -1671,7 +1671,7 @@
       "lagersystemlvhome": {
         "type": "Project",
         "dependencies": {
-          "Blazor-ApexCharts": "[8.0.0, )",
+          "Blazor-ApexCharts": "[8.1.0, )",
           "Blazor.Extensions.Canvas": "[1.1.1, )",
           "LagersystemLVHome.Application": "[1.0.0, )",
           "LagersystemLVHome.Data": "[1.0.0, )",
